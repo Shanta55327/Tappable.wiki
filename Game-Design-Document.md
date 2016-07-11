@@ -38,13 +38,16 @@
 * [list the different scenes/screens used in the game]
 
 #### Controls/Input
-[describe the control scheme used in the game]
+     Tapping the finger
 
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
 * SKS
   * [list SKS files you will need to create]
+     GameScene.sks
+     TapBox.sks
+     
 
 [Back to top ^](#)
 
@@ -55,15 +58,17 @@
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+_modifying the Game Scene to a more modern version_
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
+_adding a main menu_
+_finish the first mode_
 
 #### Week 3
 * [goals for the week]
-
+_add multiple modes of game-play
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
 
