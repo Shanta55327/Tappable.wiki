@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+the goal is to get as many points as you can under a certain amount of time
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+the same mechanics as an arcade game called Whack-a-Mole but the moles are replaced with our running candidates for the president of the USA, Hillary Clinton and Donald Trump
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+there would be 9 podiums and either trump or Clinton would pop out of each podium, randomly
 
 [Back to top ^](#)
 
@@ -35,19 +35,25 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+-main menu
+-a scene where you pick which candidate you want to whack
+-the game scene
 
 #### Controls/Input
-     Tapping the finger
+     Tapping the candidates
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  -donaldTrump
+  -hillaryClinton
+  -score
+  -timer
+
 * SKS
   * [list SKS files you will need to create]
      GameScene.sks
      TapBox.sks
-     
+     action.sks
 
 [Back to top ^](#)
 
@@ -58,23 +64,33 @@
 
 #### Week 1
 _planing your game_
-_modifying the Game Scene to a more modern version_
+_creating the game scene_
+_creating the main menu_
+_creating the scence where the player gets to choose who they want to whack
 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
-_adding a main menu_
-_finish the first mode_
+-implement a timer_
+_implement a score_
+_make trump and hillary tappable and able to disappear and tapped_
 
 #### Week 3
 * [goals for the week]
-_add multiple modes of game-play
+_add multiple modes of game-play_
+_or maybe even add more levels_
+
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
+_implement social features_
+_implement a store_
+_settings_
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
+_polish up all scenes and make them more appealing_
+_monetize?_
 
 #### Week 6
 _submitting to the App Store_
